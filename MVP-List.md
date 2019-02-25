@@ -1,5 +1,5 @@
 # MVP List
-MediumRare, a clone of Medium, is an online publishing platform where users can post stories, opinion pieces, or articles about topics that matter to them. Users can comment on posts and also give claps to express how much they enjoyed a post.
+MediumRare, a clone of Medium, is an online publishing platform where users can post stories, opinion pieces, or articles about topics that matter to them. Users can comment on posts and also give claps to posts.
 
 ### 1. Hosting on Heroku (02/26/2019)
 
@@ -23,7 +23,7 @@ MediumRare, a clone of Medium, is an online publishing platform where users can 
 + Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. Claps (03/05/2019, 2 days)
-+ Logged in users can give up to 50 claps to a post
++ Logged in users can give claps to a post
 + Logged in users can undo their claps
 + The number of claps is displayed for each post
 + Adequate styling
