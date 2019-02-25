@@ -16,7 +16,7 @@
         name: 'Lissa Dragomir',
       }
     },
-    stories: {
+    posts: {
       56: {
         id: 56,
         title: 'Surviving the Hunger Games',
@@ -35,25 +35,25 @@
         id: 9,
         body: 'So courageous of you to do that, you are an inspiration',
         authorId: 15,
-        storyId: 56,
+        postId: 56,
       },
       20: {
         id: 20,
         body: 'Your work and writing fascinates me',
         authorId: 12,
-        storyId: 81,
+        postId: 81,
       }
     },
     claps: {
       34: {
         id: 34,
         userId: 3,
-        storyId: 56,
+        postId: 56,
       },
       72: {
         id: 72,
         userId: 15,
-        storyId: 56,
+        postId: 56,
       }
     },
     follows: {
@@ -74,7 +74,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    storyForm: ["Story body cannot be blank"],
+    PostForm: ["Post body cannot be blank"],
     commentForm: ["Comment body cannot be blank"]
   },
   session: { currentUserId: 12 }
