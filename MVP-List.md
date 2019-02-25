@@ -6,7 +6,7 @@ MediumRare, a clone of Medium, is an online publishing platform where users can 
 ### 2. New account creation, login, and guest/demo login (02/27/2019, 2 days)
 + Users can sign up, log in, and log out
 + Users can use a demo login to try the site
-+ Users cannot use certain features without logging in (creating posts and giving claps)
++ Users cannot use certain features without logging in (creating posts, commenting, and giving claps)
 
 ### 3. Stories (03/01/2019, 2 days)
 + Logged in users can create posts
