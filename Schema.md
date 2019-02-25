@@ -15,7 +15,7 @@ column name     | data type | details
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-## `stories`  
+## `posts`  
 column name | data type | details  
 ------------|-----------|-----------------------------  
 `id`          | integer   | not null, primary key  
@@ -34,28 +34,28 @@ column name | data type | details
 `id`          | integer   | not null, primary key  
 `body`        | text      | not null  
 `author_id`   | integer   | not null, indexed, foreign key  
-`story_id`    | integer   | not null, indexed, foreign key  
+`post_id`     | integer   | not null, indexed, foreign key  
 `created_at`  | datetime  | not null  
 `updated_at`  | datetime  | not null  
 
 + `author_id` references `users`
-+ `story_id` references `stories`
++ `post_id` references `posts`
 + index on `author_id`
-+ index on `story_id`
++ index on `post_id`
 
 ## `claps`  
 column name | data type | details  
 ------------|-----------|-----------------------------  
 `id`          | integer   | not null, primary key  
 `user_id`     | integer   | not null, indexed, foreign key  
-`story_id`    | integer   | not null, indexed, foreign key  
+`post_id`     | integer   | not null, indexed, foreign key  
 `created_at`  | datetime  | not null  
 `updated_at`  | datetime  | not null  
 
 + `user_id` references `users`
-+ `story_id` references `stories`
++ `post_id` references `posts`
 + index on `author_id`
-+ index on `story_id`
++ index on `post_id`
 
 ## `follows`  
 column name | data type | details  
