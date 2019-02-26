@@ -11,6 +11,7 @@ MediumRare, a clone of Medium, is an online publishing platform where users can 
 ### 3. Stories (03/01/2019, 2 days)
 + Logged in users can create posts
 + Logged in users can edit their own posts
++ Logged in users can delete their own posts
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
